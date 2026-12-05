@@ -69,7 +69,7 @@ The system contains the following main modules:
 Stores employee information including:
 
 * Employee ID
-* Names
+* Names.
 * Contact information
 * Department assignment
 
@@ -97,7 +97,7 @@ Tracks office assets including:
 
 ## 4. Asset Assignment Management
 
-Records
+Records:
 
 * Which employee receives an asset
 * Assignment dates
