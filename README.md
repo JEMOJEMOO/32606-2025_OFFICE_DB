@@ -218,7 +218,7 @@ File:
 
 `packages.sql`
 
-Contains:
+Contains
 
 `asset_management_pkg`
 
@@ -249,7 +249,7 @@ Examples of implemented business rules:
 
 ## Audit System
 
-File:
+File
 
 `audit_system.sql`
 
@@ -272,7 +272,7 @@ File:
 
 Implements:
 
-* User roles
+* User roles.
 * Privilege management
 * Access restrictions
 * Database security controls
