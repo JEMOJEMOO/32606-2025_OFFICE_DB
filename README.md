@@ -97,7 +97,7 @@ Tracks office assets including:
 
 ## 4. Asset Assignment Management
 
-Records:
+Records
 
 * Which employee receives an asset
 * Assignment dates
