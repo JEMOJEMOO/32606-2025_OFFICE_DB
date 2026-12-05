@@ -7,7 +7,7 @@
 
 ---
 
-## Project Overview
+## Project Overview.
 
 The **Office Asset Tracker System** is a database management system developed to help organizations efficiently manage, monitor, and track office assets.
 
@@ -17,7 +17,7 @@ The project was developed using **Oracle Database, SQL, PL/SQL, and Power BI** t
 
 ---
 
-## Problem Statement
+## Problem Statement:
 
 Organizations often face challenges when managing office assets manually. Poor asset tracking can result in:
 
